@@ -46,3 +46,16 @@ View [cc.deb.PKGBUILD](https://github.com/skycoin/AUR/blob/main/skywire-bin/cc.d
     - `skywire -c /opt/sykywire/skywire.json`
 * skywire-visor.service
     - `skywire -c /opt/skywire/skywire-visor.json`
+
+
+#### `skywire-autoconfig`
+
+the skywire-autoconfig is triggered to run by the post-install for all packages
+
+![apt install skywire-bin](https://fiber.magnetosphere.net/img/apt_install_skywire-bin-0.6.0.png)
+
+##### `skywire-autoconfig <public-key>`
+
+![configure a remote hypervisor](https://fiber.magnetosphere.net/img/remote_hypervisor-0.6.0.png) 
+
+
