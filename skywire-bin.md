@@ -10,6 +10,16 @@ https://aur.archlinux.org/skywire-bin.git
 View [PKGBUILD](https://github.com/skycoin/AUR/blob/main/skywire-bin/PKGBUILD)<br>
 View [cc.deb.PKGBUILD](https://github.com/skycoin/AUR/blob/main/skywire-bin/cc.deb.PKGBUILD)
 
+#### Binaries provided
+
+* skywire-visor
+* skywire-cli
+* vpn-server
+* vpn-client
+* skysocks
+* skysocks-client
+* skychat
+
 #### Installation path
 ```
 /opt/skywire
