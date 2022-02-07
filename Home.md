@@ -33,6 +33,6 @@ If no release archive is available, cloned git sources are used.
 ##### Skywire
 
 * [skywire]()
-* [skywire-bin]()
+* [skywire-bin](/skywire-bin)
 * [skywire-dmsg]()
 * [skycoin-font]()
